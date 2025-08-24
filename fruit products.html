@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>2b's gallary</title>
+	<style>
+		body{
+			font-family: Arial;
+			margin: 0;
+			padding: 0;
+			background-color: orange;
+		}
+		header{
+			background: orange;
+			color: white;
+			padding: 15px 20px;
+			text-align: center;
+		}
+		.gallery-item{
+			background: white;
+			border-radius: 5px;
+			box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+			overflow: hidden;
+			text-align: center;
+		}
+		.gallery-item img{
+			width: 30%;
+			height: 180px;
+			margin-top: 10px;
+		}
+		.description{
+			padding: 10px;
+		}
+		.back-button{
+			display: inline-block;
+			text-decoration: none;
+			color: black;
+			margin: 15px;
+			font-size: 20px;
+		}
+		.back-button:hover{
+			text-decoration: underline;
+		}
+		footer{
+			text-align: center;
+			padding: 10px;
+			background: orange;
+			color: white;
+			position: relative;
+			bottom: 0;
+			width: 100%;
+		}
+	</style>
+</head>
+<body>
+<header><h1>2B' FRUIT FARM GALLERY</h1></header>
+<a href="javascript:history.back()" class="back-button">&#8592;</a>
+<div class="gallery-item">
+	<img src="apples.JPG" alt="Fresh apples">
+	<div class="description">
+		<h3>Fresh Apples</h3>
+		<p>Our apples are picked daily,ensuring the best taste and quality.</p>
+	</div>
+</div>
+
+<div class="gallery-item">
+	<img src="bananas.JPG" alt="Ripe Bananas">
+	<div class="description">
+		<h3>Ripe Bananas</h3>
+		<p>Enjoy our sweet and nutritious bananas,perfect for snacks and smoothies.</p>
+	</div>
+</div>
+
+<div class="gallery-item">
+	<img src="grapes.JPG" alt="Fresh Grapes">
+	<div class="description">
+		<h3>Fresh Grapes</h3>
+		<p>Our grapes are sweet,juicy and perfect for snacking oe making wine.</p>
+	</div>
+</div>
+
+<div class="gallery-item">
+	<img src="oranges.JPG" alt="Juicy Oranges">
+	<div class="description">
+		<h3>Juicy Oranges</h3>
+		<p>These oranges are full of flavor and are packed with vitamin c..</p>
+	</div>
+</div>
+<footer>
+	<p>&copy; 2025 2B's Fruit Farm.All rights reserved.</p>
+</footer>
+</body>
+</html>

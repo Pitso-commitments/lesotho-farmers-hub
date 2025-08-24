@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Momo's Sheep</title>
+	<style>
+		body{
+			font-family: arial;
+			margin: 0;
+			padding: 0;
+			background-color: lightgrey;
+		}
+		header{
+			background-color: darkkhaki;
+			color: white;
+			padding: 20px;
+			text-align: center;
+		}
+		.container{
+			max-width: 800px;
+			margin: 20px auto;
+			padding: 20px;
+			background:white;
+			border-radius: 5px;
+			box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+		}
+		h2{
+			color: black;
+		}
+		table{
+			width: 100%;
+			border-collapse: collapse;
+			margin: 20px;
+		}
+		td{
+			border: 1px solid black;
+			padding: 10px;
+			text-align: left;
+		}
+		.product{
+			width: 100%;
+			height: auto;
+		}
+		.testemonials{
+			margin: 20px;
+			border-radius: 5px;
+			box-shadow: 0 2px 5 px rgba(0, 0, 0, 1.0);
+			text-align: left;
+			width: 60%;
+			border: 2px solid black;
+
+		}
+		.contact{
+			margin: 10px;
+			border-radius: 5px;
+			box-shadow: 0 2px 5 px rgba(0, 0, 0, 1.0);
+			text-align: left;
+			width: 30%;
+			border: 2px solid black;
+			margin-left: 850px;
+			margin-top: -175px;
+		}
+		.back-button{
+			display: inline-block;
+			text-decoration: none;
+			color: black;
+			margin: 15px;
+			font-size: 20px;
+		}
+		.back-button:hover{
+			text-decoration: underline;
+		}
+		footer{
+			text-align: center;
+			padding: 10px;
+			background: darkkhaki;
+			color: white;
+			position: relative;
+			bottom: 0;
+			width: 100%;
+		}
+
+		@media (max-width: 600px){
+			body{
+				background: pink;
+			}
+			.product{
+				width: 80px;
+			}
+			table{
+				display: block ;
+				overflow: auto;
+			}
+			td{
+				display: inline-block;
+				width: 30%;
+				box-sizing: border-box;
+				margin: 0 5px;
+				border: none;
+			}
+			td img{
+				width: 70%;
+			}
+			.contact{
+				text-align: center;
+				margin-left: 60px;
+				margin-top: 50px;
+			}
+
+		}
+	</style>
+</head>
+<body>
+<header>
+	<h1>Momo's Sheep</h1>
+</header>
+<a href="javascript:history.back()" class="back-button">&#8592;</a>
+ <div class="about">
+ 	<h2>About us</h2>
+ 	<p>Welcome to Momo's Sheep! We are dedicated to raising healthy, happy sheep and providing high quality wool and the meat productsto our community. Our farm practices sustainable farming practices to ensure the best care for our animals and the environment.</p>
+ </div>
+ <h2>Our Products</h2>
+ <table>
+ 	<tr>
+ 		<td>
+ 			<img src="wool.png" alt="Wool" class="product"><br>Wool from M250.00
+ 		</td>
+ 		<td>
+ 			<img src="lamb-meat.png" alt="lamb-meat" class="product"><br>Lamb meat- M89.99 per kg
+ 		</td>
+ 		<td>
+ 			<img src="sheep-meat.png" alt="sheep-meat" class="product"><br>Sheep meat- M109.99 per kg
+ 		</td>
+ 	</tr>
+ </table>
+ 	
+ <div class="testemonials">
+ 	<h2>Testemonials</h2>
+ 	<p>"The wool from Momo's Sheep is the best i've ever used for my knitting projects! - <b>Pitso.M</b>"</p>
+ 	<p>"My family and i love the lamb meat! It's always fresh and flavorful. - <b>Japi.M</b>"</p>
+ </div>
+ <div class="contact">
+	<h2>Contact Us</h2>
+	<p><strong>Email:</strong>momosheepfarm@gmail.com</p>
+	<p><strong>Phone:</strong>+22 467 021</p>
+	<p><strong>Address:</strong>Mapholaneng,Mokhotlong,Lesotho</p>
+
+</div>
+<footer>
+	<p>&copy; 2025 Momo's Sheep.All rights reserved.</p>
+</footer>
+
+</body>
+</html>
